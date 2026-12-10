@@ -1,0 +1,1 @@
+Trust your tools, respect your context limit, and remember: when in doubt, check the docs before hallucinating a brilliant lie.
